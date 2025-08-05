@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Using if-else statement
+        let timeOfDay = "morning";
+        let user = "Maggie";
+        let greetingIf;
+        if (timeOfDay === "morning") {
+            greetingIf = "Good morning";
+        } else if (timeOfDay === "afternoon") {
+            greetingIf = "Good afternoon";
+        } else if (timeOfDay === "evening") {
+            greetingIf = "Good evening";
+        } else {
+            greetingIf = "Not timeOfDay";
+        }
+        console.log(greetingIf + " " + user);
+        // Using switch statement
+        let timeOftheDay = "evening" ;
+        let greeting;
+        switch (timeOftheDay) {
+            case "morning":
+                greeting = "Good morning";
+                break;
+            case "afternoon":
+                greeting = "Good afternoon";
+                break;
+            case "evening":
+                greeting = "Good evening";
+                break;
+            default:
+                greeting = "Not timeOfDay";
+        }
+        console.log(greeting + " User");
+    </script>
+</body>
+</html>
