@@ -7,16 +7,13 @@
 </head>
 <body>
     <script>
-        //receives a sentence
-        function receivesSentence(sentence) {
-
-            sentence = "hello world";
-            let totalVowels = sentence.match(/[aeiou]/gi)?.length || 0;
-            return totalVowels;
-
-            
+        function countVowels(sentence) {
+            return sentence.match(/[aeiou]/gi)?.length || 0;
         }
-        console.log(totalVowels);
+
+        let sentence = "Hello World";
+        console.log(countVowels(sentence)); 
+        
     </script>
 </body>
 </html>
